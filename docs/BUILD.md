@@ -10,7 +10,7 @@
 
 ## 순서
 1. `tools/` 의 스크립트를 작업 폴더에 복사하고, 원본 ROM을 `jp.nds` 로, `EZ_DAT.BIN`·`EZ_TBL.BIN` 을 `dat.bin`·`tbl.bin` 으로 둡니다.
-2. `python extract.py` 로 번역 단위를 뽑고 `python face.py` 로 얼굴 아이콘 대사창을 분류합니다.
+2. `python arc.py` 로 묶음을 풀어 `res.pkl` 을 만들고, `python extract.py` 로 번역 단위를 뽑고 `python face.py` 로 얼굴 아이콘 대사창을 분류합니다.
 3. `python mkimg.py` 로 그림 글자를 만들고 `python build.py` → `kr.nds`
 4. xdelta: `xdelta3 -e -0 -S none -s "Emblem of Gundam (Japan).nds" kr.nds Emblem_of_Gundam_NDS_KO_v1.0.xdelta`
 
