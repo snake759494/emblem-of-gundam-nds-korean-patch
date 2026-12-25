@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "Emblem of Gundam (Japan) YEGJ",
+  "patches": [
+    {
+      "xdelta": "Emblem_of_Gundam_NDS_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 5022769,
+        "md5": "0f2325ad46ad81584da51d51a289d742",
+        "sha1": "6344dcc9e7e3c45262316dad6d4c898aef010271",
+        "sha256": "309430df372aee733b5de6cbe69e0cce038ea9f5d612e999b145d0de4ea9ed54"
+      },
+      "source": {
+        "size": 67108864,
+        "md5": "990fd103c824efb5afa09d36c4e2ad54",
+        "sha1": "c60906c2084281daf2c948b17443c25040f3d365",
+        "sha256": "0cb48c1e232469792e0701da8805cf31de72000989c3bbdddf8f37145f3116bc"
+      },
+      "result": {
+        "size": 56012424,
+        "md5": "1cded86951803fc3fcea085668bb90b7",
+        "sha1": "1bf6a1331662f0829f8cb9dbd85f3b757a368e6d",
+        "sha256": "7deaee145011ad1a789d3360c5c5eb66a7491fb05de7bfaa9bbbbef821dd6908"
+      }
+    }
+  ]
+}
